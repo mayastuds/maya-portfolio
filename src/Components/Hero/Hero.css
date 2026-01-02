@@ -1,0 +1,107 @@
+.hero-container {
+  min-height: 100vh;
+  background: #111; /* Clean dark background */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  position: relative;
+  perspective: 1000px;
+  padding: 0 20px;
+}
+
+.hero-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 80px;
+  z-index: 1;
+  max-width: 1200px;
+  flex-wrap: wrap;
+}
+
+.img-card {
+  transform-style: preserve-3d;
+  transition: transform 0.2s ease;
+}
+
+.profile-img-fluid {
+  width: 280px;
+  height: 280px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 25px 60px rgba(223, 137, 8, 0.25), 0 10px 30px rgba(180, 21, 255, 0.2);
+  transition: box-shadow 0.3s ease;
+}
+
+.profile-img-fluid:hover {
+  box-shadow: 0 35px 80px rgba(223, 137, 8, 0.4), 0 15px 40px rgba(180, 21, 255, 0.35);
+}
+
+.text-gradient {
+  background: linear-gradient(270deg, #DF8908 10%, #B415FF 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+}
+
+.hero-text-content h1 {
+  font-size: 58px;
+  font-weight: 900;
+  color: white;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.hero-text-content p {
+  font-size: 20px;
+  color: #e0e0e0;
+  margin-bottom: 30px;
+  max-width: 600px;
+  line-height: 1.6;
+}
+
+.hero-btns {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.btn-primary, .btn-secondary {
+  padding: 16px 45px;
+  border-radius: 50px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background: linear-gradient(264deg, #DF8908, #B415FF);
+  color: white;
+  border: none;
+  box-shadow: 0 8px 20px rgba(223, 137, 8, 0.3);
+}
+
+.btn-primary:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 30px rgba(223, 137, 8, 0.5);
+}
+
+.btn-secondary {
+  background: transparent;
+  color: white;
+  border: 2px solid white;
+}
+
+.btn-secondary:hover {
+  transform: scale(1.05);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+@media (max-width: 950px) {
+  .hero-wrapper {
+    flex-direction: column;
+    text-align: center;
+  }
+}

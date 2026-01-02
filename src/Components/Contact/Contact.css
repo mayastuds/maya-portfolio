@@ -1,0 +1,181 @@
+/* Container */
+.contact {
+    padding: 100px 10%;
+    color: white;
+    background: #111;
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Section Title */
+.contact-title {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.contact-title h1 {
+    font-size: 48px;
+    font-weight: 700;
+}
+
+.contact-title img {
+    width: 60px;
+    height: auto;
+}
+
+/* Main Section */
+.contact-section {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+/* Left Info */
+.contact-left {
+    flex: 1;
+    min-width: 300px;
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    padding: 40px 30px;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-left:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 25px 40px rgba(0, 0, 0, 0.7);
+}
+
+.contact-left h1 {
+    font-size: 36px;
+    font-weight: 700;
+    background: linear-gradient(270deg, #DF8908 10%, #B415FF 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.contact-left p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #e0e0e0;
+}
+
+/* Contact Details */
+.contact-details {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contact-detail {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 18px;
+    background: rgba(255, 255, 255, 0.03);
+    padding: 12px 20px;
+    border-radius: 15px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.contact-detail:hover {
+    background: linear-gradient(264deg, #DF8908 -5%, #B415FF 106%);
+    color: white;
+}
+
+.contact-detail img {
+    width: 28px;
+    height: 28px;
+    object-fit: contain;
+}
+
+/* Right Form */
+.contact-right {
+    flex: 1;
+    min-width: 300px;
+    max-width: 600px;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    padding: 40px 30px;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-right:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 25px 40px rgba(0, 0, 0, 0.7);
+}
+
+.contact-right form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contact-right input,
+.contact-right textarea {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 15px;
+    padding: 15px 20px;
+    font-size: 16px;
+    color: white;
+    outline: none;
+    transition: 0.3s;
+}
+
+.contact-right input:focus,
+.contact-right textarea:focus {
+    border: 1px solid #B415FF;
+    box-shadow: 0 0 10px rgba(180,21,255,0.5);
+}
+
+.contact-right textarea {
+    resize: none;
+    min-height: 140px;
+}
+
+.contact-right button {
+    padding: 16px 30px;
+    border-radius: 50px;
+    background: linear-gradient(264deg, #DF8908 -5%, #B415FF 106%);
+    border: none;
+    color: white;
+    font-size: 18px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-right button:hover {
+    transform: scale(1.05);
+}
+
+/* Responsive */
+@media (max-width: 950px) {
+    .contact-section {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .contact-left, .contact-right {
+        max-width: 100%;
+        width: 90%;
+    }
+}

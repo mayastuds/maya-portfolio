@@ -1,0 +1,125 @@
+.about {
+    padding: 80px 10%;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+    background: #111;
+}
+
+.about-title {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.about-title h1 {
+    font-size: 60px;
+    font-weight: 800;
+}
+
+.about-title img {
+    width: 140px;
+    position: absolute;
+    bottom: -10px;
+    right: 42%;
+    z-index: -1;
+}
+
+.about-sections {
+    display: flex;
+    gap: 80px;
+    align-items: flex-start;
+}
+
+.about-right {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    font-size: 20px;
+    line-height: 1.8;
+}
+
+.about-right b {
+    color: #B415FF;
+}
+
+.about-skills {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.about-skill {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    transition: transform 0.3s ease;
+}
+
+.about-skill:hover {
+    transform: translateX(10px);
+}
+
+.skill-bar-container {
+    width: 100%;
+    height: 10px;
+    background: #333;
+    border-radius: 50px;
+}
+
+.about-skill hr {
+    height: 100%;
+    border: none;
+    border-radius: 50px;
+    background: linear-gradient(90deg, #DF8908 0%, #B415FF 100%);
+}
+
+.about-achivments {
+    display: flex;
+    justify-content: space-around;
+    padding: 40px 0;
+}
+
+.about-achivment {
+    text-align: center;
+    cursor: default;
+}
+
+.about-achivment h2 {
+    font-size: 54px;
+    font-weight: 800;
+    background: linear-gradient(90deg, #DF8908 0%, #B415FF 100%);
+    -webkit-background-clip: text;
+    background-clip: text; /* Fixes warning */
+    -webkit-text-fill-color: transparent;
+    transition: 0.4s;
+}
+
+.about-achivment:hover h2 {
+    transform: scale(1.15);
+}
+
+.achivment-divider {
+    width: 2px;
+    height: 70px;
+    background: #444;
+}
+
+@media (max-width: 1024px) {
+    .about-sections {
+        flex-direction: column;
+    }
+    .about-title h1 { font-size: 44px; }
+    .about-achivments {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    .achivment-divider { display: none; }
+}

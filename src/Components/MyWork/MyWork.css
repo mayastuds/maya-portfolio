@@ -1,0 +1,53 @@
+.mywork {
+  padding: 80px 10%;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+  background: #111;
+}
+
+.mywork-title {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  text-align: center;
+}
+
+.mywork-title h1 {
+  font-size: 60px;
+  font-weight: 800;
+}
+
+.mywork-title img {
+  width: 140px;
+  position: absolute;
+  bottom: 0px;
+  right: 0;
+  z-index: -1;
+}
+
+.mywork-title p {
+  font-size: 20px;
+  color: #ccc;
+  max-width: 700px;
+}
+
+.mywork-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 40px;
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .mywork-title h1 {
+    font-size: 40px;
+  }
+  .mywork-title img {
+    width: 100px;
+    right: 20%;
+  }
+}
